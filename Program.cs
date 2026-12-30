@@ -1,4 +1,4 @@
-using EM_Blazor_RX.Net_App;
+using EM_Blazor.NetAI_App;
 using Microsoft.AspNetCore.Components.Web;
 using Microsoft.AspNetCore.Components.WebAssembly.Hosting;
 

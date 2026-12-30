@@ -1,1 +1,1 @@
-# EM-Blazor-RX.Net-App
+# EM-Blazor.NetAI-App

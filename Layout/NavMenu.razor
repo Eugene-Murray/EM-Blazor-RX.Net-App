@@ -10,9 +10,9 @@
 <aside class="sidebar @(_sidebarOpen ? "sidebar-open" : "")">
 
 	<a href="/" class="sidebar-brand" @onclick="CloseSidebar">
-		<img src="rx-logo.png" alt="ReactiveX" class="sidebar-brand-logo" />
+		<img src="rx-logo.png" alt=".Net AI" class="sidebar-brand-logo" />
 		<div>
-			<div class="sidebar-brand-name">Rx.NET</div>
+			<div class="sidebar-brand-name">.Net AI</div>
 			<div class="sidebar-brand-sub">in Blazor</div>
 		</div>
 	</a>
@@ -20,18 +20,21 @@
 	<nav>
 		<div class="sidebar-section">Get Started</div>
 		<NavLink href="" Match="NavLinkMatch.All" @onclick="CloseSidebar">
-			<span class="nav-icon">🏠</span> Introduction
+			<span class="nav-icon">🏠</span> Home
+		</NavLink>
+		<NavLink href="about" @onclick="CloseSidebar">
+			<span class="nav-icon">ℹ️</span> About
+		</NavLink>
+		<NavLink href="blog" @onclick="CloseSidebar">
+			<span class="nav-icon">📝</span> Blog
 		</NavLink>
 
 		<div class="sidebar-section">Learn</div>
-		<NavLink href="operators" @onclick="CloseSidebar">
-			<span class="nav-icon">⚡</span> Operators
+		<NavLink href="tutorials" @onclick="CloseSidebar">
+			<span class="nav-icon">🎓</span> Tutorials
 		</NavLink>
-		<NavLink href="subjects" @onclick="CloseSidebar">
-			<span class="nav-icon">📡</span> Subjects
-		</NavLink>
-		<NavLink href="recipes" @onclick="CloseSidebar">
-			<span class="nav-icon">🍳</span> Recipes
+		<NavLink href="github-repos" @onclick="CloseSidebar">
+			<span class="nav-icon">🐙</span> GitHub Repos
 		</NavLink>
 	</nav>
 

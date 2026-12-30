@@ -24,7 +24,7 @@ jobs:
         with:
           global-json-file: global.json
       - name: Publish Blazor WebAssembly app
-        run: dotnet publish EM-Blazor-RX.Net-App.csproj --configuration Release --output artifacts/publish
+        run: dotnet publish EM-Blazor.NetAI-App.csproj --configuration Release --output artifacts/publish
       - name: Build And Deploy
         id: builddeploy
         uses: Azure/static-web-apps-deploy@v1

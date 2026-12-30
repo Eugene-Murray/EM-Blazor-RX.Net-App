@@ -1,8 +1,16 @@
 @page "/recipes"
+@page "/tutorials/recipes"
 @inject IJSRuntime JS
 @implements IDisposable
 
-<PageTitle>Recipes — Rx.NET in Blazor</PageTitle>
+<PageTitle>.Net AI — Rx.NET Recipes</PageTitle>
+
+<div class="tutorial-tabs">
+	<NavLink href="tutorials/rxnet" class="cat-tab">Rx.NET in Blazor</NavLink>
+	<NavLink href="tutorials/operators" class="cat-tab">Operators</NavLink>
+	<NavLink href="tutorials/subjects" class="cat-tab">Subjects</NavLink>
+	<NavLink href="tutorials/recipes" class="cat-tab">Recipes</NavLink>
+</div>
 
 <div class="page-header">
 	<div class="page-header-badge">🍳 Patterns</div>

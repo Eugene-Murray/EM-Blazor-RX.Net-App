@@ -397,6 +397,15 @@ p { margin-bottom: .85rem; color: var(--text); }
 .btn-group { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; }
 
 /* ─── Operator Sections ────────────────────────────────────────────────────── */
+.tutorial-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin-bottom: 1.2rem;
+    padding-bottom: .8rem;
+    border-bottom: 1px solid var(--border);
+}
+
 .category-tabs {
     display: flex;
     flex-wrap: wrap;
@@ -412,6 +421,8 @@ p { margin-bottom: .85rem; color: var(--text); }
 }
 
 .cat-tab {
+    display: inline-flex;
+    align-items: center;
     padding: .4rem .9rem;
     border-radius: 20px;
     font-size: .8rem;
@@ -423,9 +434,10 @@ p { margin-bottom: .85rem; color: var(--text); }
     border-color: var(--border);
     color: var(--text-muted);
     font-family: inherit;
+    text-decoration: none;
 }
 
-.cat-tab:hover { border-color: var(--accent); color: var(--accent); }
+.cat-tab:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
 .cat-tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
 .operator-grid {

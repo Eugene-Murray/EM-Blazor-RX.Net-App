@@ -1,7 +1,14 @@
-﻿@page "/"
+﻿@page "/tutorials/rxnet"
 @inject IJSRuntime JS
 
-<PageTitle>Rx.NET in Blazor — Introduction</PageTitle>
+<PageTitle>.Net AI — Rx.NET in Blazor</PageTitle>
+
+<div class="tutorial-tabs">
+    <NavLink href="tutorials/rxnet" class="cat-tab">Rx.NET in Blazor</NavLink>
+    <NavLink href="tutorials/operators" class="cat-tab">Operators</NavLink>
+    <NavLink href="tutorials/subjects" class="cat-tab">Subjects</NavLink>
+    <NavLink href="tutorials/recipes" class="cat-tab">Recipes</NavLink>
+</div>
 
 <!-- Hero -->
 <div class="hero">
@@ -17,17 +24,17 @@
 
 <!-- Quick-nav cards -->
 <div class="quick-links">
-    <a href="operators" class="quick-link-card">
+    <a href="tutorials/operators" class="quick-link-card">
         <span class="ql-icon">⚡</span>
         <span class="ql-title">Operators</span>
         <span class="ql-sub">Creation · Transform · Filter · Combine · Error · Utility · Multicast</span>
     </a>
-    <a href="subjects" class="quick-link-card">
+    <a href="tutorials/subjects" class="quick-link-card">
         <span class="ql-icon">📡</span>
         <span class="ql-title">Subjects</span>
         <span class="ql-sub">Subject · Behavior · Replay · AsyncSubject</span>
     </a>
-    <a href="recipes" class="quick-link-card">
+    <a href="tutorials/recipes" class="quick-link-card">
         <span class="ql-icon">🍳</span>
         <span class="ql-title">Recipes</span>
         <span class="ql-sub">Type-ahead · Retry · State · Cancellation · Progress</span>
